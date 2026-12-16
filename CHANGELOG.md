@@ -2,6 +2,22 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [1.0.12](https://github.com/wittdennis/ansible-role-install-etcdctl/compare/54de992b391e361c1bed64aa2eb6749aac1da027..1.0.12) - 2026-12-16
+#### Bug Fixes
+- (**deps**) update dependency etcd-io/etcd to v3.7.5 - ([fd81edb](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/fd81edba597d08f3fc83c07943eac47fd8c0a514)) - wittdennis-renovate[bot]
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.82 - ([758f6e0](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/758f6e0e535c1023a4757dac09f472f394650ae9)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.81 - ([ab565a6](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/ab565a6a97df53c6ee737991c2247690d1f8350c)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.80 - ([bcaa909](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/bcaa909f6514f2d6c87e2d4083162317ac787582)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.79 - ([c7befe4](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/c7befe4418d91455f640a7580801050b5f33a86b)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.78 - ([ca7a364](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/ca7a3643d603052ad53793585fbf81c08501481a)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.77 - ([d9996d5](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/d9996d52a385b8fd7bef1c861ca06fc2a2c7349a)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.76 - ([dbbe444](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/dbbe44481e2ea9b0098f33b32f167f0ba2efca06)) - wittdennis-renovate[bot]
+#### Miscellaneous Chores
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.11.1 - ([54de992](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/54de992b391e361c1bed64aa2eb6749aac1da027)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [1.0.11](https://github.com/wittdennis/ansible-role-install-etcdctl/compare/e700854318eaad8cf13e3a55a422ecfa69f516cb..1.0.11) - 2026-11-19
 #### Bug Fixes
 - (**deps**) update dependency etcd-io/etcd to v3.7.4 - ([c7bb021](https://github.com/wittdennis/ansible-role-install-etcdctl/commit/c7bb0211da0dfe84cf282e41d249e86fdd002581)) - wittdennis-renovate[bot]
